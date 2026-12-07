@@ -3,11 +3,11 @@
   "schemaVersion": 1,
   "channel": "godot-android-players",
   "packageName": "com.infiniterealities.godot",
-  "versionCode": 182,
-  "versionName": "0.182.0",
-  "size": 473093868,
-  "sha256": "6ed7845819e3ff6936f5f178071f354d02a94f837b112537a8cd6489079191b8",
+  "versionCode": 183,
+  "versionName": "0.183.0",
+  "size": 473099484,
+  "sha256": "a8ebc64469d5be66afde8c6329e7ce2ae98f3e427a442dfe60cfc43e0ecc4694",
   "minSdk": 24,
-  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-android-build-182/InfiniteRealities-Godot-Android-Build182.apk",
-  "notes": "Build182 removes pronouns from profiles and lets signed-in players change their password."
+  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-android-build-183/InfiniteRealities-Godot-Android-Build183.apk",
+  "notes": "Build183 preserves Tyrannosaurus Rex\u2019s Double Strike through battle protection and adds a Merry Christmas play prompt."
 }
