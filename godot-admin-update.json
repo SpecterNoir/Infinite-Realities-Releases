@@ -3,13 +3,13 @@
   "schemaVersion": 1,
   "channel": "godot-android-admin",
   "packageName": "com.infiniterealities.godot",
-  "versionCode": 178,
-  "versionName": "0.178.0",
-  "size": 473207933,
-  "sha256": "5186789252d6426af7e86d3a6a26e59ca92c27abeaad3a9183fb2516263e2f31",
+  "versionCode": 182,
+  "versionName": "0.182.0",
+  "size": 473240504,
+  "sha256": "ef9539083a854690a15999f0460d0866986bec318e693edf0634fbcfc1ea6e72",
   "minSdk": 24,
-  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-admin-build-178/InfiniteRealities-Godot-Admin-Build178.apk.enc",
-  "notes": "Build 178 animates played Actions from the hand through a card spotlight into the correct Afterlife pile.",
+  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-admin-build-182/InfiniteRealities-Godot-Admin-Build182.apk.enc",
+  "notes": "Build182 removes pronouns from profiles and lets signed-in players change their password.",
   "encryption": "aes-256-ctr",
-  "iv": "31aed3dd37d1be59921900e4e5639000"
+  "iv": "4dce3962cb3f6ee62f73e65e1b4042f3"
 }
