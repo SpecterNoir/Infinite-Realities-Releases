@@ -3,13 +3,13 @@
   "schemaVersion": 1,
   "channel": "godot-android-admin",
   "packageName": "com.infiniterealities.godot",
-  "versionCode": 130,
-  "versionName": "0.130.0",
-  "size": 470697028,
-  "sha256": "0482157dc0505cc4809bedc7f0542a751642b2b8838266e8837e452fe1cb53d5",
+  "versionCode": 178,
+  "versionName": "0.178.0",
+  "size": 473207933,
+  "sha256": "5186789252d6426af7e86d3a6a26e59ca92c27abeaad3a9183fb2516263e2f31",
   "minSdk": 24,
-  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-admin-build-130/InfiniteRealities-Godot-Admin-Build130.apk.enc",
-  "notes": "Build130 fixes online deck-to-hand effects and shows eligible cards in the match picker.",
+  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-admin-build-178/InfiniteRealities-Godot-Admin-Build178.apk.enc",
+  "notes": "Build 178 animates played Actions from the hand through a card spotlight into the correct Afterlife pile.",
   "encryption": "aes-256-ctr",
-  "iv": "63e219c496076a2c8621d9614d5ffd69"
+  "iv": "31aed3dd37d1be59921900e4e5639000"
 }
