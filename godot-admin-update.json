@@ -3,13 +3,13 @@
   "schemaVersion": 1,
   "channel": "godot-android-admin",
   "packageName": "com.infiniterealities.godot",
-  "versionCode": 184,
-  "versionName": "0.184.0",
-  "size": 473157536,
-  "sha256": "69dd508593cce30a1fd90a2f97f12fc7772a4fafc4e2036cf8cc8cac0284f8e6",
+  "versionCode": 185,
+  "versionName": "0.185.0",
+  "size": 475166660,
+  "sha256": "adf2d42157d62fbe8111e80401ef9770bb00d2c80376a2a274e3cf6bda2f7314",
   "minSdk": 24,
-  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-admin-build-184/InfiniteRealities-Godot-Admin-Build184.apk.enc",
-  "notes": "Build 184 adds 14 themed and meta opponent decks to Play AI and improves Expert attack sequencing, endgame defense, and tactical play.",
+  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-admin-build-185/InfiniteRealities-Godot-Admin-Build185.apk.enc",
+  "notes": "Build185 prevents Intangible Characters from blocking and updates nine Ready cards.",
   "encryption": "aes-256-ctr",
-  "iv": "69153d3295a913d99a57bfec74e04190"
+  "iv": "5c4d5c99331d5fe7fd274620443f8c59"
 }
