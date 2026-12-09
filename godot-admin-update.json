@@ -3,13 +3,13 @@
   "schemaVersion": 1,
   "channel": "godot-android-admin",
   "packageName": "com.infiniterealities.godot",
-  "versionCode": 183,
-  "versionName": "0.183.0",
-  "size": 473247740,
-  "sha256": "55a17d442d07a520ab59f8a47b9b74f46dbadf5b1d3f6935fcc7218709273be4",
+  "versionCode": 184,
+  "versionName": "0.184.0",
+  "size": 473157536,
+  "sha256": "69dd508593cce30a1fd90a2f97f12fc7772a4fafc4e2036cf8cc8cac0284f8e6",
   "minSdk": 24,
-  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-admin-build-183/InfiniteRealities-Godot-Admin-Build183.apk.enc",
-  "notes": "Build183 preserves Tyrannosaurus Rex\u2019s Double Strike through battle protection and adds a Merry Christmas play prompt.",
+  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-admin-build-184/InfiniteRealities-Godot-Admin-Build184.apk.enc",
+  "notes": "Build 184 adds 14 themed and meta opponent decks to Play AI and improves Expert attack sequencing, endgame defense, and tactical play.",
   "encryption": "aes-256-ctr",
-  "iv": "a72238ecfff4b8cc98519117be5869c3"
+  "iv": "69153d3295a913d99a57bfec74e04190"
 }

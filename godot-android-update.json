@@ -3,11 +3,11 @@
   "schemaVersion": 1,
   "channel": "godot-android-players",
   "packageName": "com.infiniterealities.godot",
-  "versionCode": 183,
-  "versionName": "0.183.0",
-  "size": 473099484,
-  "sha256": "a8ebc64469d5be66afde8c6329e7ce2ae98f3e427a442dfe60cfc43e0ecc4694",
+  "versionCode": 184,
+  "versionName": "0.184.0",
+  "size": 473016208,
+  "sha256": "f430b6d17e8dbf87ccfa62f7be71d920a19e29971ac1e31184681d146f8b32ae",
   "minSdk": 24,
-  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-android-build-183/InfiniteRealities-Godot-Android-Build183.apk",
-  "notes": "Build183 preserves Tyrannosaurus Rex\u2019s Double Strike through battle protection and adds a Merry Christmas play prompt."
+  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-android-build-184/InfiniteRealities-Godot-Android-Build184.apk",
+  "notes": "Build 184 adds 14 themed and meta opponent decks to Play AI and improves Expert attack sequencing, endgame defense, and tactical play."
 }
