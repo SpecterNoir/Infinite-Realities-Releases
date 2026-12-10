@@ -3,11 +3,11 @@
   "schemaVersion": 1,
   "channel": "godot-android-players",
   "packageName": "com.infiniterealities.godot",
-  "versionCode": 191,
-  "versionName": "0.191.0",
-  "size": 536885536,
-  "sha256": "16290f30a672028d684cb30cd5320f65cd586b5e466a97e0cbe8535b912fe22a",
+  "versionCode": 206,
+  "versionName": "0.206.0",
+  "size": 516499790,
+  "sha256": "f4251580ac02e2eabb3cb68ccfeea1017e33e0b9d1e43068bd3b50123598394e",
   "minSdk": 24,
-  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-android-build-191/InfiniteRealities-Godot-Android-Build191.apk",
-  "notes": "Build191 implements the revised Mordred, Spinosaurus and Compsognathus and updates Wild Bill Hickok."
+  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-android-build-206/InfiniteRealities-Godot-Android-Build206.apk",
+  "notes": "Build206 restores in-app Android updates for Players and Admin."
 }
