@@ -3,11 +3,11 @@
   "schemaVersion": 1,
   "channel": "godot-android-players",
   "packageName": "com.infiniterealities.godot",
-  "versionCode": 190,
-  "versionName": "0.190.0",
-  "size": 532918676,
-  "sha256": "acc3504eae6c068447fa43580f99885d830d0ab0edc2e2b78c888a7b9dfc8c83",
+  "versionCode": 191,
+  "versionName": "0.191.0",
+  "size": 536885536,
+  "sha256": "16290f30a672028d684cb30cd5320f65cd586b5e466a97e0cbe8535b912fe22a",
   "minSdk": 24,
-  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-android-build-190/InfiniteRealities-Godot-Android-Build190.apk",
-  "notes": "Build190 adds the tournament opponent picker and opens Play Against AI at Expert difficulty."
+  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-android-build-191/InfiniteRealities-Godot-Android-Build191.apk",
+  "notes": "Build191 implements the revised Mordred, Spinosaurus and Compsognathus and updates Wild Bill Hickok."
 }
