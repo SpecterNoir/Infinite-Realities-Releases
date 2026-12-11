@@ -3,13 +3,13 @@
   "schemaVersion": 1,
   "channel": "godot-android-admin",
   "packageName": "com.infiniterealities.godot",
-  "versionCode": 208,
-  "versionName": "0.208.0",
-  "size": 517002129,
-  "sha256": "8976dcda087d66c6c6d8479ca8505d19d39cbde84f130053e065210f0d7f18b0",
+  "versionCode": 209,
+  "versionName": "0.209.0",
+  "size": 516999565,
+  "sha256": "fd8d840a4348f27d9012b60e5153d8243e16bc5c587230cd2362a30c31daeb55",
   "minSdk": 24,
-  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-admin-build-208/InfiniteRealities-Godot-Admin-Build208.apk.enc",
-  "notes": "Build208 saves recent AI and PvP match replays and lets players report a specific moment from Match settings.",
+  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-admin-build-209/InfiniteRealities-Godot-Admin-Build209.apk.enc",
+  "notes": "Build209 lets Characters attack an empty Space within Range and gives eligible defenders a chance to Block from that Space.",
   "encryption": "aes-256-ctr",
-  "iv": "fca8e7e888a84e4671cbb3e12325a5c3"
+  "iv": "83e9a473a733598a0a8f4fb1cd1ad29b"
 }

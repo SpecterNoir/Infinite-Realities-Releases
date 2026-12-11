@@ -3,11 +3,11 @@
   "schemaVersion": 1,
   "channel": "godot-android-players",
   "packageName": "com.infiniterealities.godot",
-  "versionCode": 208,
-  "versionName": "0.208.0",
-  "size": 516857645,
-  "sha256": "febf5e8e28b7848f62e2a41a7b4531f10a6cec76adb0de2f343c343ce6339df2",
+  "versionCode": 209,
+  "versionName": "0.209.0",
+  "size": 516856933,
+  "sha256": "4b0a589f2a08502dc2b272bc21535eb5f44ee9c29a2a981942d8a467633c541b",
   "minSdk": 24,
-  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-android-build-208/InfiniteRealities-Godot-Android-Build208.apk",
-  "notes": "Build208 saves recent AI and PvP match replays and lets players report a specific moment from Match settings."
+  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-android-build-209/InfiniteRealities-Godot-Android-Build209.apk",
+  "notes": "Build209 lets Characters attack an empty Space within Range and gives eligible defenders a chance to Block from that Space."
 }
