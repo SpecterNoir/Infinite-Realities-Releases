@@ -3,11 +3,11 @@
   "schemaVersion": 1,
   "channel": "godot-android-players",
   "packageName": "com.infiniterealities.godot",
-  "versionCode": 206,
-  "versionName": "0.206.0",
-  "size": 516499790,
-  "sha256": "f4251580ac02e2eabb3cb68ccfeea1017e33e0b9d1e43068bd3b50123598394e",
+  "versionCode": 207,
+  "versionName": "0.207.0",
+  "size": 516734793,
+  "sha256": "2e8ff4e0049db251bda81105bc3ebda8d18deb84aba16300dba16296d498871e",
   "minSdk": 24,
-  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-android-build-206/InfiniteRealities-Godot-Android-Build206.apk",
-  "notes": "Build206 restores in-app Android updates for Players and Admin."
+  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-android-build-207/InfiniteRealities-Godot-Android-Build207.apk",
+  "notes": "Build207 fixes duplicate card adds and removals in the deck builder."
 }
