@@ -3,13 +3,13 @@
   "schemaVersion": 1,
   "channel": "godot-android-admin",
   "packageName": "com.infiniterealities.godot",
-  "versionCode": 214,
-  "versionName": "0.214.0",
-  "size": 517698878,
-  "sha256": "bcd9ff5248ae3012ccae791e5e16ab9f4a8da17738f992f4f6ee8ebbf9c89c0a",
+  "versionCode": 215,
+  "versionName": "0.215.0",
+  "size": 517699394,
+  "sha256": "a1bbf7661a04a3697ed6b3e309c5a6d2628450a35a06368ffe6f40c30a03b1dd",
   "minSdk": 24,
-  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-admin-build-214/InfiniteRealities-Godot-Admin-Build214.apk.enc",
-  "notes": "Build214 restores the mobile Destroy explosion and Defeat crumble, and enlarges the executing effect card so its highlighted text is easier to read.",
+  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-admin-build-215/InfiniteRealities-Godot-Admin-Build215.apk.enc",
+  "notes": "Build215 gives larger mobile hands more room while keeping cards overlapped, adds live Power beside HP, and removes the HP meter and Hand label.",
   "encryption": "aes-256-ctr",
-  "iv": "03037ec39b7651cc9e44fb5995447847"
+  "iv": "3d79bc4f5e5b79f5240b3b3a9b11706f"
 }
