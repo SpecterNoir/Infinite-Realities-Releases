@@ -3,13 +3,13 @@
   "schemaVersion": 1,
   "channel": "godot-android-admin",
   "packageName": "com.infiniterealities.godot",
-  "versionCode": 215,
-  "versionName": "0.215.0",
-  "size": 517699394,
-  "sha256": "a1bbf7661a04a3697ed6b3e309c5a6d2628450a35a06368ffe6f40c30a03b1dd",
+  "versionCode": 216,
+  "versionName": "0.216.0",
+  "size": 517721947,
+  "sha256": "2e48fedcdaf3f731ebdf2eae71e39daf996d90a367dc1b3c87aa669bfe957a0d",
   "minSdk": 24,
-  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-admin-build-215/InfiniteRealities-Godot-Admin-Build215.apk.enc",
-  "notes": "Build215 gives larger mobile hands more room while keeping cards overlapped, adds live Power beside HP, and removes the HP meter and Hand label.",
+  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-admin-build-216/InfiniteRealities-Godot-Admin-Build216.apk.enc",
+  "notes": "Build216 lines up mobile Energy cards, gives selected Characters a breathing white glow, and highlights the Afterlife in gold when a legal effect can use it.",
   "encryption": "aes-256-ctr",
-  "iv": "3d79bc4f5e5b79f5240b3b3a9b11706f"
+  "iv": "33b9ad4c285cdf175098c571a62a051d"
 }
