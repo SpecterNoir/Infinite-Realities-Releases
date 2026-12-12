@@ -3,11 +3,11 @@
   "schemaVersion": 1,
   "channel": "godot-android-players",
   "packageName": "com.infiniterealities.godot",
-  "versionCode": 210,
-  "versionName": "0.210.0",
-  "size": 517550102,
-  "sha256": "febeef866e43ace933ab5cf223f96db538ffb955d767a14081e3bc8800555abd",
+  "versionCode": 211,
+  "versionName": "0.211.0",
+  "size": 517538766,
+  "sha256": "41f570caf6b4871a1f01dd1b02b006d12f3667789da785d0f20d29ca7102bc07",
   "minSdk": 24,
-  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-android-build-210/InfiniteRealities-Godot-Android-Build210.apk",
-  "notes": "Build210 adds a two-second Versus intro with speed lines and a plate collision, a heavier final hit with a cracked screen for the losing player, and clearer Search cards that glow or grey out by eligibility."
+  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-android-build-211/InfiniteRealities-Godot-Android-Build211.apk",
+  "notes": "Build211 restores the mobile title-screen clash between Arthur and Dracula."
 }
