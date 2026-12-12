@@ -3,11 +3,11 @@
   "schemaVersion": 1,
   "channel": "godot-android-players",
   "packageName": "com.infiniterealities.godot",
-  "versionCode": 212,
-  "versionName": "0.212.0",
-  "size": 517544238,
-  "sha256": "aa621f76804eafdadef9be87f3ebb7caeedd041f859682c54a0e085918ee2308",
+  "versionCode": 213,
+  "versionName": "0.213.0",
+  "size": 517548354,
+  "sha256": "8e6da58c8542db518bba72841b2235dc170782b947eab08dfe6969f4206f4c3d",
   "minSdk": 24,
-  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-android-build-212/InfiniteRealities-Godot-Android-Build212.apk",
-  "notes": "Build212 restores saved decks made before sign-in and carries older Starter decks into the current collection."
+  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-android-build-213/InfiniteRealities-Godot-Android-Build213.apk",
+  "notes": "Build213 fixes the mobile profile save failure and saves changed showcase selections together with the profile."
 }
