@@ -3,11 +3,11 @@
   "schemaVersion": 1,
   "channel": "godot-android-players",
   "packageName": "com.infiniterealities.godot",
-  "versionCode": 213,
-  "versionName": "0.213.0",
-  "size": 517548354,
-  "sha256": "8e6da58c8542db518bba72841b2235dc170782b947eab08dfe6969f4206f4c3d",
+  "versionCode": 214,
+  "versionName": "0.214.0",
+  "size": 517553102,
+  "sha256": "65b78feb211a4ba0a0e4e39d758b5254b888e2cf114de494ae7f052d40bedff8",
   "minSdk": 24,
-  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-android-build-213/InfiniteRealities-Godot-Android-Build213.apk",
-  "notes": "Build213 fixes the mobile profile save failure and saves changed showcase selections together with the profile."
+  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-android-build-214/InfiniteRealities-Godot-Android-Build214.apk",
+  "notes": "Build214 restores the mobile Destroy explosion and Defeat crumble, and enlarges the executing effect card so its highlighted text is easier to read."
 }
