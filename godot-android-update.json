@@ -3,11 +3,11 @@
   "schemaVersion": 1,
   "channel": "godot-android-players",
   "packageName": "com.infiniterealities.godot",
-  "versionCode": 209,
-  "versionName": "0.209.0",
-  "size": 516856933,
-  "sha256": "4b0a589f2a08502dc2b272bc21535eb5f44ee9c29a2a981942d8a467633c541b",
+  "versionCode": 210,
+  "versionName": "0.210.0",
+  "size": 517550102,
+  "sha256": "febeef866e43ace933ab5cf223f96db538ffb955d767a14081e3bc8800555abd",
   "minSdk": 24,
-  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-android-build-209/InfiniteRealities-Godot-Android-Build209.apk",
-  "notes": "Build209 lets Characters attack an empty Space within Range and gives eligible defenders a chance to Block from that Space."
+  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-android-build-210/InfiniteRealities-Godot-Android-Build210.apk",
+  "notes": "Build210 adds a two-second Versus intro with speed lines and a plate collision, a heavier final hit with a cracked screen for the losing player, and clearer Search cards that glow or grey out by eligibility."
 }
