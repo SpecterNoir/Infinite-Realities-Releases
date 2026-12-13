@@ -3,11 +3,11 @@
   "schemaVersion": 1,
   "channel": "godot-android-players",
   "packageName": "com.infiniterealities.godot",
-  "versionCode": 217,
-  "versionName": "0.217.0",
-  "size": 517875767,
-  "sha256": "e33e587cbc9d5ac53b0dd156285eb8e52e0f06f296e3aa2cb6503979a430bd44",
+  "versionCode": 219,
+  "versionName": "0.219.0",
+  "size": 517876243,
+  "sha256": "a599a9e5a9c3d6b1aa80879340136f77e01596d1c274c1737936ed53ea241460",
   "minSdk": 24,
-  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-android-build-217/InfiniteRealities-Godot-Android-Build217.apk",
-  "notes": "Build217 clarifies that Growth keeps all attached Items and fixes five-card Search ordering, Life attack counting, deck recovery and Admin replays."
+  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-android-build-219/InfiniteRealities-Godot-Android-Build219.apk",
+  "notes": "Build219 updates field stats and selection, clarifies the Afterlife glow, and lets ready Growth upgrades attack immediately."
 }
