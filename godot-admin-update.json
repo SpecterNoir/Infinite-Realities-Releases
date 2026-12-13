@@ -3,13 +3,13 @@
   "schemaVersion": 1,
   "channel": "godot-android-admin",
   "packageName": "com.infiniterealities.godot",
-  "versionCode": 219,
-  "versionName": "0.219.0",
-  "size": 518023191,
-  "sha256": "9daeb195672a792d92645737d28d6b8782fc6054a915e175987f98a2a980c24e",
+  "versionCode": 220,
+  "versionName": "0.220.0",
+  "size": 518027819,
+  "sha256": "f94d475059d8d8f7eaeef1f834bf2264f95d7019f557e505d814dd08c7a2e809",
   "minSdk": 24,
-  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-admin-build-219/InfiniteRealities-Godot-Admin-Build219.apk.enc",
-  "notes": "Build219 updates field stats and selection, clarifies the Afterlife glow, and lets ready Growth upgrades attack immediately.",
+  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-admin-build-220/InfiniteRealities-Godot-Admin-Build220.apk.enc",
+  "notes": "Build220 restores Carnwennan after zero-damage attacks, keeps Extra Deck Tokens available for repeated summons, and fixes online Justice responses to Carnwennan and Wolves.",
   "encryption": "aes-256-ctr",
-  "iv": "b8a4798d85cc4325f0eeea7afd65de5c"
+  "iv": "e6e260da5f559c043fa0e088d2bcaf77"
 }
