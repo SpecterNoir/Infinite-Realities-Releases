@@ -3,11 +3,11 @@
   "schemaVersion": 1,
   "channel": "godot-android-players",
   "packageName": "com.infiniterealities.godot",
-  "versionCode": 216,
-  "versionName": "0.216.0",
-  "size": 517576195,
-  "sha256": "48bc8988968db6add3dbc3bc98b4dfb699eef0173a546d5668a18922d53d375a",
+  "versionCode": 217,
+  "versionName": "0.217.0",
+  "size": 517875767,
+  "sha256": "e33e587cbc9d5ac53b0dd156285eb8e52e0f06f296e3aa2cb6503979a430bd44",
   "minSdk": 24,
-  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-android-build-216/InfiniteRealities-Godot-Android-Build216.apk",
-  "notes": "Build216 lines up mobile Energy cards, gives selected Characters a breathing white glow, and highlights the Afterlife in gold when a legal effect can use it."
+  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-android-build-217/InfiniteRealities-Godot-Android-Build217.apk",
+  "notes": "Build217 clarifies that Growth keeps all attached Items and fixes five-card Search ordering, Life attack counting, deck recovery and Admin replays."
 }
