@@ -3,11 +3,11 @@
   "schemaVersion": 1,
   "channel": "godot-android-players",
   "packageName": "com.infiniterealities.godot",
-  "versionCode": 221,
-  "versionName": "0.221.0",
-  "size": 517884035,
-  "sha256": "a0217bd5eca385b5e798fe5a7fdd47a888ef55c00203f15d51654e448ad7576a",
+  "versionCode": 222,
+  "versionName": "0.222.0",
+  "size": 519149103,
+  "sha256": "2a73ef227a2d9c02bb61a78147200453e90bad4ab1dcd4e030b3232487776345",
   "minSdk": 24,
-  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-android-build-221/InfiniteRealities-Godot-Android-Build221.apk",
-  "notes": "Build221 enlarges the selected hand card and brings it in front of the other cards."
+  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-android-build-222/InfiniteRealities-Godot-Android-Build222.apk",
+  "notes": "Build222 improves hand selection, Energy healing, Search, counterattack prompts, Location artwork and equipped Item previews."
 }
