@@ -3,13 +3,13 @@
   "schemaVersion": 1,
   "channel": "godot-android-admin",
   "packageName": "com.infiniterealities.godot",
-  "versionCode": 222,
-  "versionName": "0.222.0",
-  "size": 519296743,
-  "sha256": "ee15ba8dacb59b97d45c91d8ae769b82b50e9f28511920e50994189cf646deb0",
+  "versionCode": 223,
+  "versionName": "0.223.0",
+  "size": 519297951,
+  "sha256": "ec9e8ba2f7f8ecef5a146888363dcac7ce5c4f0030a84690063f6778a512de43",
   "minSdk": 24,
-  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-admin-build-222/InfiniteRealities-Godot-Admin-Build222.apk.enc",
-  "notes": "Build222 improves hand selection, Energy healing, Search, counterattack prompts, Location artwork and equipped Item previews.",
+  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-admin-build-223/InfiniteRealities-Godot-Admin-Build223.apk.enc",
+  "notes": "Build223 makes paying to reveal an unpaid Hidden Character during your Main execute its When Played effects.",
   "encryption": "aes-256-ctr",
-  "iv": "df213fbfcea7134c6435b9db906e0d71"
+  "iv": "081b9bf42d64192421569bba3da17a69"
 }
