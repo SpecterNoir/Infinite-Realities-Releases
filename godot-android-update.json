@@ -3,11 +3,11 @@
   "schemaVersion": 1,
   "channel": "godot-android-players",
   "packageName": "com.infiniterealities.godot",
-  "versionCode": 222,
-  "versionName": "0.222.0",
-  "size": 519149103,
-  "sha256": "2a73ef227a2d9c02bb61a78147200453e90bad4ab1dcd4e030b3232487776345",
+  "versionCode": 223,
+  "versionName": "0.223.0",
+  "size": 519150911,
+  "sha256": "b38dfd7a7856241e5a9eb6975658bf1faf0d5f1ddb650a75623ad59528a4bc6c",
   "minSdk": 24,
-  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-android-build-222/InfiniteRealities-Godot-Android-Build222.apk",
-  "notes": "Build222 improves hand selection, Energy healing, Search, counterattack prompts, Location artwork and equipped Item previews."
+  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-android-build-223/InfiniteRealities-Godot-Android-Build223.apk",
+  "notes": "Build223 makes paying to reveal an unpaid Hidden Character during your Main execute its When Played effects."
 }
