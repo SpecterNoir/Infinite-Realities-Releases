@@ -3,13 +3,13 @@
   "schemaVersion": 1,
   "channel": "godot-android-admin",
   "packageName": "com.infiniterealities.godot",
-  "versionCode": 220,
-  "versionName": "0.220.0",
-  "size": 518027819,
-  "sha256": "f94d475059d8d8f7eaeef1f834bf2264f95d7019f557e505d814dd08c7a2e809",
+  "versionCode": 221,
+  "versionName": "0.221.0",
+  "size": 518031659,
+  "sha256": "6267f198dc5785ae7c4629d776664c504a456f95ee279de4a94dfdde031582fa",
   "minSdk": 24,
-  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-admin-build-220/InfiniteRealities-Godot-Admin-Build220.apk.enc",
-  "notes": "Build220 restores Carnwennan after zero-damage attacks, keeps Extra Deck Tokens available for repeated summons, and fixes online Justice responses to Carnwennan and Wolves.",
+  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-admin-build-221/InfiniteRealities-Godot-Admin-Build221.apk.enc",
+  "notes": "Build221 enlarges the selected hand card and brings it in front of the other cards.",
   "encryption": "aes-256-ctr",
-  "iv": "e6e260da5f559c043fa0e088d2bcaf77"
+  "iv": "69dfacea9c141a5a1bb219810404fc50"
 }
