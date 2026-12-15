@@ -3,13 +3,13 @@
   "schemaVersion": 1,
   "channel": "godot-android-admin",
   "packageName": "com.infiniterealities.godot",
-  "versionCode": 224,
-  "versionName": "0.224.0",
-  "size": 519298567,
-  "sha256": "5bef2b9a000183801150d8b9f38c5312b648d42a86fbfeb2445af018eefdfbca",
+  "versionCode": 225,
+  "versionName": "0.225.0",
+  "size": 481977233,
+  "sha256": "085ab55c6ca7b53fd38d3c9554d362cbf961ef3896bb7431a4b432e48a3432e5",
   "minSdk": 24,
-  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-admin-build-224/InfiniteRealities-Godot-Admin-Build224.apk.enc",
-  "notes": "Build224 restores the Deck Spotlight eye icon and fixes missing artwork on opposing Characters with equipped Items.",
+  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-admin-build-225/InfiniteRealities-Godot-Admin-Build225.apk.enc",
+  "notes": "Build225 adds Frontier and Christmas effects and updates Gunslinger identities.",
   "encryption": "aes-256-ctr",
-  "iv": "150698b60ca28e635d46981db561055c"
+  "iv": "eb5a91fb6eff592bee9359bbc0e9da88"
 }
