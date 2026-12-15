@@ -3,11 +3,11 @@
   "schemaVersion": 1,
   "channel": "godot-android-players",
   "packageName": "com.infiniterealities.godot",
-  "versionCode": 225,
-  "versionName": "0.225.0",
-  "size": 481831129,
-  "sha256": "4a691d0816c36fde9ead437fdcfb747eac884b417c9f3b44cc23c4e01f7ec8ab",
+  "versionCode": 226,
+  "versionName": "0.226.0",
+  "size": 481832449,
+  "sha256": "d2973d03fa0a62df34853a983aca1a7c4c9f67413559037b491b9fd55b95bf43",
   "minSdk": 24,
-  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-android-build-225/InfiniteRealities-Godot-Android-Build225.apk",
-  "notes": "Build225 adds Frontier and Christmas effects and updates Gunslinger identities."
+  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-android-build-226/InfiniteRealities-Godot-Android-Build226.apk",
+  "notes": "Build226 updates Doc Holliday to recover Frontier cards and keeps bundled cards visible during artwork retries."
 }
