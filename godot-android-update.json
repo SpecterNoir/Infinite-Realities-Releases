@@ -3,11 +3,11 @@
   "schemaVersion": 1,
   "channel": "godot-android-players",
   "packageName": "com.infiniterealities.godot",
-  "versionCode": 226,
-  "versionName": "0.226.0",
-  "size": 481832449,
-  "sha256": "d2973d03fa0a62df34853a983aca1a7c4c9f67413559037b491b9fd55b95bf43",
+  "versionCode": 227,
+  "versionName": "0.227.0",
+  "size": 486535403,
+  "sha256": "63188fc47f15e8397f8b113ebb01bd6efe67a99a07ae0783e708b342529aed0a",
   "minSdk": 24,
-  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-android-build-226/InfiniteRealities-Godot-Android-Build226.apk",
-  "notes": "Build226 updates Doc Holliday to recover Frontier cards and keeps bundled cards visible during artwork retries."
+  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-android-build-227/InfiniteRealities-Godot-Android-Build227.apk",
+  "notes": "Build227 adds ten reviewed cards, visual movement choices, clearer Hidden placements, and deck-specific covers."
 }
