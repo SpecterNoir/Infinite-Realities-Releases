@@ -3,13 +3,13 @@
   "schemaVersion": 1,
   "channel": "godot-android-admin",
   "packageName": "com.infiniterealities.godot",
-  "versionCode": 226,
-  "versionName": "0.226.0",
-  "size": 481978921,
-  "sha256": "3394a3b04a685dc7088138d1ba6422ebc4a71f108f7de1cb3523687da5728a83",
+  "versionCode": 227,
+  "versionName": "0.227.0",
+  "size": 486682743,
+  "sha256": "07bd7190b16a3635ef9ff6ae99b207ce9d5b5d7661356ebeb8766c2fdbd49f8d",
   "minSdk": 24,
-  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-admin-build-226/InfiniteRealities-Godot-Admin-Build226.apk.enc",
-  "notes": "Build226 updates Doc Holliday to recover Frontier cards and keeps bundled cards visible during artwork retries.",
+  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-admin-build-227/InfiniteRealities-Godot-Admin-Build227.apk.enc",
+  "notes": "Build227 adds ten reviewed cards, visual movement choices, clearer Hidden placements, and deck-specific covers.",
   "encryption": "aes-256-ctr",
-  "iv": "c6285c565a3a5577dbaeff23156dbc79"
+  "iv": "72b28590fcff23d602d748b0d889259e"
 }
