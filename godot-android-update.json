@@ -3,11 +3,11 @@
   "schemaVersion": 1,
   "channel": "godot-android-players",
   "packageName": "com.infiniterealities.godot",
-  "versionCode": 229,
-  "versionName": "0.229.0",
-  "size": 488233092,
-  "sha256": "2470ecba57d673ec0769665b605e603a022cbf542975bd1d86b4ad3d0b29eda4",
+  "versionCode": 230,
+  "versionName": "0.230.0",
+  "size": 488225100,
+  "sha256": "59e380d0d4df1826de30f601a4ef556a77eb67554b283a525d836739bf5518fa",
   "minSdk": 24,
-  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-android-build-229/InfiniteRealities-Godot-Android-Build229.apk",
-  "notes": "Build229 updates Good Witch of the North, Winkie Country, and There Is No Place Like Home."
+  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-android-build-230/InfiniteRealities-Godot-Android-Build230.apk",
+  "notes": "Build230 implements the revised Emerald City and Silver Shoes effects."
 }
