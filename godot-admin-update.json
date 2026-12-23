@@ -3,13 +3,13 @@
   "schemaVersion": 1,
   "channel": "godot-android-admin",
   "packageName": "com.infiniterealities.godot",
-  "versionCode": 228,
-  "versionName": "0.228.0",
-  "size": 486671500,
-  "sha256": "4f811239ad05bfb6c70bfaf8d89c4178125735df47b12644573eca78a0113255",
+  "versionCode": 229,
+  "versionName": "0.229.0",
+  "size": 488381416,
+  "sha256": "eb8ed37995a3e184559448f3a2162dcad8cf666dee91e6b4d5aea754027c82a5",
   "minSdk": 24,
-  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-admin-build-228/InfiniteRealities-Godot-Admin-Build228.apk.enc",
-  "notes": "Build228 adds Admin match replays, paces AI turns, fixes zero-PWR battles and Locker destruction costs, and updates twelve cards.",
+  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-admin-build-229/InfiniteRealities-Godot-Admin-Build229.apk.enc",
+  "notes": "Build229 updates Good Witch of the North, Winkie Country, and There Is No Place Like Home.",
   "encryption": "aes-256-ctr",
-  "iv": "ad2c2e34394fa8fa1bf457e55794f09c"
+  "iv": "bdec7f9db2aded59adb63919c35c454c"
 }
