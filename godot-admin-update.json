@@ -3,13 +3,13 @@
   "schemaVersion": 1,
   "channel": "godot-android-admin",
   "packageName": "com.infiniterealities.godot",
-  "versionCode": 230,
-  "versionName": "0.230.0",
-  "size": 488367220,
-  "sha256": "1316566c702aab1993ac0a0a2ff4b1c7ccfa91ca243696c3751aad9c108af972",
+  "versionCode": 231,
+  "versionName": "0.231.0",
+  "size": 488389561,
+  "sha256": "1abda6123759ac24b00817be3218f4cba4de83a78b90cc6f61812e07b39764c1",
   "minSdk": 24,
-  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-admin-build-230/InfiniteRealities-Godot-Admin-Build230.apk.enc",
-  "notes": "Build230 implements the revised Emerald City and Silver Shoes effects.",
+  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-admin-build-231/InfiniteRealities-Godot-Admin-Build231.apk.enc",
+  "notes": "Build231 adds gameplay replays with timed and stepped playback, quick friend challenges, and unranked VS Self testing.",
   "encryption": "aes-256-ctr",
-  "iv": "f3e616ca9acb3a559b4c181eeda6ad3a"
+  "iv": "7bf5f8a0a12cdea15d6abdfa9283a0d2"
 }
