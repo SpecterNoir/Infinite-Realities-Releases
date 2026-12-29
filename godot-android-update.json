@@ -3,11 +3,11 @@
   "schemaVersion": 1,
   "channel": "godot-android-players",
   "packageName": "com.infiniterealities.godot",
-  "versionCode": 231,
-  "versionName": "0.231.0",
-  "size": 488247469,
-  "sha256": "74108e57e7d4d9ad3add6cd63327f6b7360fe69d9af16ac7819cf8f912d1486f",
+  "versionCode": 232,
+  "versionName": "0.232.0",
+  "size": 499533421,
+  "sha256": "d4424b6349495e2cde7dc3be9cd5177dc36207bfb500a48231d2290b050edebc",
   "minSdk": 24,
-  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-android-build-231/InfiniteRealities-Godot-Android-Build231.apk",
-  "notes": "Build231 adds gameplay replays with timed and stepped playback, quick friend challenges, and unranked VS Self testing."
+  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-android-build-232/InfiniteRealities-Godot-Android-Build232.apk",
+  "notes": "Build 232 updates all 22 Ready cards, including the Detective effects."
 }
