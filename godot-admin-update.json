@@ -3,13 +3,13 @@
   "schemaVersion": 1,
   "channel": "godot-android-admin",
   "packageName": "com.infiniterealities.godot",
-  "versionCode": 232,
-  "versionName": "0.232.0",
-  "size": 499676241,
-  "sha256": "1856220aeaa4b3f6ad0eaba38863f3773ad42dd768729588ee9ece4872ba9435",
+  "versionCode": 233,
+  "versionName": "0.233.0",
+  "size": 509128893,
+  "sha256": "6e18a156cd2d01c0a6d50d5e0604bb1cb6ee787d6bfd74d5f49fb5da514ad31b",
   "minSdk": 24,
-  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-admin-build-232/InfiniteRealities-Godot-Admin-Build232.apk.enc",
-  "notes": "Build 232 updates all 22 Ready cards, including the Detective effects.",
+  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-admin-build-233/InfiniteRealities-Godot-Admin-Build233.apk.enc",
+  "notes": "Build 233 fixes deck covers, simultaneous healing and Silver Shoes, adds searchable declarations, and implements 26 Ready cards.",
   "encryption": "aes-256-ctr",
-  "iv": "3817328633e8857b40cb3cb2bacd8339"
+  "iv": "a4bfca799b01d55b0fb1c8bb8359053f"
 }
