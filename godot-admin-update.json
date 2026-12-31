@@ -3,13 +3,13 @@
   "schemaVersion": 1,
   "channel": "godot-android-admin",
   "packageName": "com.infiniterealities.godot",
-  "versionCode": 234,
-  "versionName": "0.234.0",
-  "size": 509130473,
-  "sha256": "c60f36fb1f219c1c4e5e0f5afcd1d295319407fe005b03c269318124e62a1335",
+  "versionCode": 235,
+  "versionName": "0.235.0",
+  "size": 509130217,
+  "sha256": "096adea659b84bb39c362f84c2dd9ea44464e4534e4f9b7bd8b247dc25477b59",
   "minSdk": 24,
-  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-admin-build-234/InfiniteRealities-Godot-Admin-Build234.apk.enc",
-  "notes": "Build 234 keeps Detective reveals open for inspection, improves guessing and reduces artwork retries during matches.",
+  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-admin-build-235/InfiniteRealities-Godot-Admin-Build235.apk.enc",
+  "notes": "Build 235 shows Locations before their effects resolve and gives both players a clear view of newly equipped Items.",
   "encryption": "aes-256-ctr",
-  "iv": "b93a3c6de696f7a8960777055eaf52a2"
+  "iv": "f7d50bbd0a93f4bd86c580edf63a74f0"
 }
