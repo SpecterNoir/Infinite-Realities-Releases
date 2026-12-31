@@ -3,13 +3,13 @@
   "schemaVersion": 1,
   "channel": "godot-android-admin",
   "packageName": "com.infiniterealities.godot",
-  "versionCode": 233,
-  "versionName": "0.233.0",
-  "size": 509128893,
-  "sha256": "6e18a156cd2d01c0a6d50d5e0604bb1cb6ee787d6bfd74d5f49fb5da514ad31b",
+  "versionCode": 234,
+  "versionName": "0.234.0",
+  "size": 509130473,
+  "sha256": "c60f36fb1f219c1c4e5e0f5afcd1d295319407fe005b03c269318124e62a1335",
   "minSdk": 24,
-  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-admin-build-233/InfiniteRealities-Godot-Admin-Build233.apk.enc",
-  "notes": "Build 233 fixes deck covers, simultaneous healing and Silver Shoes, adds searchable declarations, and implements 26 Ready cards.",
+  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-admin-build-234/InfiniteRealities-Godot-Admin-Build234.apk.enc",
+  "notes": "Build 234 keeps Detective reveals open for inspection, improves guessing and reduces artwork retries during matches.",
   "encryption": "aes-256-ctr",
-  "iv": "a4bfca799b01d55b0fb1c8bb8359053f"
+  "iv": "b93a3c6de696f7a8960777055eaf52a2"
 }
