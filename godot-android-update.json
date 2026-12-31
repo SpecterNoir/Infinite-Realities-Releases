@@ -3,11 +3,11 @@
   "schemaVersion": 1,
   "channel": "godot-android-players",
   "packageName": "com.infiniterealities.godot",
-  "versionCode": 234,
-  "versionName": "0.234.0",
-  "size": 508989213,
-  "sha256": "bd215bd44f30b59b56b96ccc864b317168b6f862127fbc03698dae5c4e040ca5",
+  "versionCode": 235,
+  "versionName": "0.235.0",
+  "size": 508989061,
+  "sha256": "2ca08e56e99e907eb26cead8ed1a47867adb300eb7e0b54df475a12aa6b78af9",
   "minSdk": 24,
-  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-android-build-234/InfiniteRealities-Godot-Android-Build234.apk",
-  "notes": "Build 234 keeps Detective reveals open for inspection, improves guessing and reduces artwork retries during matches."
+  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-android-build-235/InfiniteRealities-Godot-Android-Build235.apk",
+  "notes": "Build 235 shows Locations before their effects resolve and gives both players a clear view of newly equipped Items."
 }
