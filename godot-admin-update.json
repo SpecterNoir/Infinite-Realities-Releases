@@ -3,13 +3,13 @@
   "schemaVersion": 1,
   "channel": "godot-android-admin",
   "packageName": "com.infiniterealities.godot",
-  "versionCode": 235,
-  "versionName": "0.235.0",
-  "size": 509130217,
-  "sha256": "096adea659b84bb39c362f84c2dd9ea44464e4534e4f9b7bd8b247dc25477b59",
+  "versionCode": 236,
+  "versionName": "0.236.0",
+  "size": 509135421,
+  "sha256": "8b0b918f0e025a38f8775fafd93341829a4d73f3557a0a57ab261673a261138c",
   "minSdk": 24,
-  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-admin-build-235/InfiniteRealities-Godot-Admin-Build235.apk.enc",
-  "notes": "Build 235 shows Locations before their effects resolve and gives both players a clear view of newly equipped Items.",
+  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-admin-build-236/InfiniteRealities-Godot-Admin-Build236.apk.enc",
+  "notes": "Build 236 simplifies Title and Home editing and verifies shared changes after publishing.",
   "encryption": "aes-256-ctr",
-  "iv": "f7d50bbd0a93f4bd86c580edf63a74f0"
+  "iv": "4d715fa9d55714326d55e1acc1798f19"
 }
