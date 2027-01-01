@@ -3,13 +3,13 @@
   "schemaVersion": 1,
   "channel": "godot-android-admin",
   "packageName": "com.infiniterealities.godot",
-  "versionCode": 236,
-  "versionName": "0.236.0",
-  "size": 509135421,
-  "sha256": "8b0b918f0e025a38f8775fafd93341829a4d73f3557a0a57ab261673a261138c",
+  "versionCode": 237,
+  "versionName": "0.237.0",
+  "size": 451879474,
+  "sha256": "0a82721fe0a006345bb77b9ac276a1e85bdd2158e3398e811431c7dd9fa64783",
   "minSdk": 24,
-  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-admin-build-236/InfiniteRealities-Godot-Admin-Build236.apk.enc",
-  "notes": "Build 236 simplifies Title and Home editing and verifies shared changes after publishing.",
+  "downloadUrl": "https://github.com/SpecterNoir/Infinite-Realities-Releases/releases/download/godot-admin-build-237/InfiniteRealities-Godot-Admin-Build237.apk.enc",
+  "notes": "Build 237 adds opening hand previews, finishing artwork and 19 updated cards.",
   "encryption": "aes-256-ctr",
-  "iv": "4d715fa9d55714326d55e1acc1798f19"
+  "iv": "e7d7085baf0d956fe8fd7790408d3675"
 }
